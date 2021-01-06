@@ -18,4 +18,10 @@ Welcome to the Recipes-Web-App wiki, below you'll see how the web app looks like
 
 ### Allows to add new recipe to the database, user has to specify the name, recipe and URL to display the image of the recipe.
 
+# Edit Recipe
+
+![EditRecipe](https://user-images.githubusercontent.com/55446533/103812611-ab859500-5056-11eb-9ef9-3c0e6b952543.PNG)
+
+### Here we can edit our recipe, all the changes will be updated.
+
 
